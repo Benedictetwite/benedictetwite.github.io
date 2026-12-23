@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Benedicte Twite Ndeze · Machine learning for health and African languages</title>
+  <meta name="description" content="Data analyst and machine-learning researcher in Kinshasa. A held-out evaluation of tuberculosis screening from cough audio, presented at Deep Learning Indaba 2026.">
+  <meta name="theme-color" content="#FAFAF7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1214" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://benedictetwite.github.io/">
+  <link rel="canonical" href="https://benedictetwite.github.io/">
+  <meta property="og:title" content="Benedicte Twite Ndeze · Machine learning for health and African languages">
+  <meta property="og:description" content="Can a cough recording help screen for tuberculosis? A held-out evaluation on 1,082 people from seven countries, with the weak results reported too.">
+  <meta property="og:image" content="https://benedictetwite.github.io/assets/img/og-v1.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Benedicte Twite Ndeze, home">
+      <span class="mono-mark" aria-hidden="true">BT</span>
+      <span class="brand-name">Benedicte Twite Ndeze</span>
+    </a>
+    <nav aria-label="Sections">
+      <ul class="nav-links">
+        <li><a href="#research" data-i18n="nav_research">Projects</a></li>
+        <li><a href="#experience" data-i18n="nav_experience">Experience</a></li>
+        <li><a href="#community" data-i18n="nav_community">Community</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+      </div>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch colour theme">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero wrap">
+    <div class="hero-text">
+      <p class="meta" data-i18n="hero_meta">Kinshasa, DRC · Data analyst · ML researcher</p>
+      <h1>Benedicte Twite Ndeze</h1>
+      <p class="lead" data-i18n="hero_lead">I build machine-learning systems for health and test them the hard way: data held back until the end, confidence intervals, and a plain account of what they cannot do.</p>
+      <p class="sub" data-i18n="hero_sub">Data Analyst at Equity BCDC. Computer science graduate from Mapon University. Co-organiser of IndabaX DRC. My study on tuberculosis screening from cough audio was presented as a poster at Deep Learning Indaba 2026 in Lagos.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#research" data-i18n="cta_research">Read the TB study</a>
+        <a class="btn btn-ghost" href="assets/cv/Benedicte_Twite_Ndeze_CV_2026.pdf" download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+          <span data-i18n="cta_cv">Download CV</span> <span class="muted">PDF</span>
+        </a>
+      </div>
+    </div>
+    <figure class="portrait">
+      <picture>
+        <source type="image/webp" srcset="assets/img/benedicte-480.webp 480w, assets/img/benedicte-800.webp 800w" sizes="(max-width: 760px) 70vw, 380px">
+        <img src="assets/img/benedicte-800.jpg" srcset="assets/img/benedicte-480.jpg 480w, assets/img/benedicte-800.jpg 800w" sizes="(max-width: 760px) 70vw, 380px" width="800" height="1000" alt="Portrait of Benedicte Twite Ndeze, smiling, in a white shirt and grey sweater vest">
+      </picture>
+    </figure>
+  </section>
+
+  <!-- Research -->
+  <section class="section" id="research" aria-labelledby="research-title">
+    <div class="wrap">
+      <p class="sec-num"><span>01</span> <span data-i18n="sec_research">Projects</span></p>
+      <div class="research">
+        <div class="research-text">
+          <h2 id="research-title" data-i18n="r_title">Can a cough recording help screen for tuberculosis?</h2>
+          <p data-i18n="r_intro">Tuberculosis kills more than a million people a year, and many of them are never tested. A phone recording of a cough would make a cheap first filter, if it works. I tested that idea on the CODA TB DREAM data: 1,082 people from seven countries, 9,772 coughs, with TB confirmed by microbiological tests.</p>
+          <h3 data-i18n="r_found">What I found</h3>
+          <ul class="findings">
+            <li data-i18n="r_f1">Cough audio carries a real but weak TB signal: an AUC of <b class="num">0.66</b> (95% CI 0.57–0.75) on 217 people kept aside until the end.</li>
+            <li data-i18n="r_f2">Clinical information does better on its own (<b class="num">0.77</b>). Adding the audio to it changes almost nothing: <b class="num">+0.008</b>.</li>
+            <li data-i18n="r_f3">No model reaches the WHO target for a triage test, 90% sensitivity with 70% specificity. The best reaches <b class="num">52%</b> specificity.</li>
+            <li data-i18n="r_f4">The audio score also picks up the recording site and the speaker's sex, so every result is measured within each country.</li>
+          </ul>
+          <p class="method" data-i18n="r_method">Method: participant-level cross-validation · a test set used once, under a protocol committed before scoring · wav2vec2 embeddings and logistic regression · bootstrap confidence intervals · error, bias and noise-robustness analysis.</p>
+          <div class="cta">
+            <a class="btn btn-primary" id="demo-link" href="#" target="_blank" rel="noopener" hidden>
+              <span data-i18n="r_demo">Try the demo</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+            <span class="badge"><span class="dot" aria-hidden="true"></span><span data-i18n="r_poster">Poster · Deep Learning Indaba 2026, Lagos</span></span>
+          </div>
+          <p class="stack">Python · PyTorch · wav2vec2 · scikit-learn · Streamlit</p>
+        </div>
+
+        <figure class="plot-card" id="forest" aria-labelledby="forest-cap">
+          <div class="plot-head">
+            <span class="plot-title" data-i18n="p_title">Held-out test set · AUC within country</span>
+            <span class="plot-n">n = 217 · 59 TB</span>
+          </div>
+          <div class="plot" role="img" aria-describedby="forest-table">
+            <svg id="forest-svg" viewBox="0 0 560 250" preserveAspectRatio="xMidYMid meet"></svg>
+            <div class="readout" id="forest-readout" aria-live="polite"></div>
+          </div>
+          <figcaption id="forest-cap" data-i18n="p_cap">Dots: estimate. Bars: 95% bootstrap interval. Dashed line: chance, which is also what the recording site alone achieves within a country. Data: CODA TB DREAM.</figcaption>
+          <details class="table-view">
+            <summary data-i18n="p_table">Show as a table</summary>
+            <div class="table-scroll"><table id="forest-table">
+              <thead><tr><th data-i18n="t_model">Model</th><th>AUC (95% CI)</th><th data-i18n="t_sens">Sensitivity</th><th data-i18n="t_spec">Specificity</th></tr></thead>
+              <tbody>
+                <tr><td data-i18n="m_audio">Cough audio</td><td class="num">0.659 (0.570–0.753)</td><td class="num">93.2%</td><td class="num">15.2%</td></tr>
+                <tr><td data-i18n="m_clin">Clinical information</td><td class="num">0.773 (0.696–0.847)</td><td class="num">91.5%</td><td class="num">51.9%</td></tr>
+                <tr><td data-i18n="m_both">Clinical + audio</td><td class="num">0.777 (0.699–0.853)</td><td class="num">91.5%</td><td class="num">48.1%</td></tr>
+              </tbody>
+            </table></div>
+          </details>
+        </figure>
+      </div>
+
+      <!--
+        More projects: copy this block inside <div class="projects"> below (remove the "hidden" attribute
+        on the container the first time), and add FR translations for the data-i18n keys in assets/js/site.js.
+
+        <article class="project">
+          <img src="assets/img/projects/NAME.jpg" alt="" width="1200" height="750" loading="lazy">
+          <div class="project-body">
+            <p class="when">2026 · Context (hackathon, job, course)</p>
+            <h3 data-i18n="pX_title">Project title</h3>
+            <p data-i18n="pX_desc">One or two sentences: the problem, what you built, the result with its baseline.</p>
+            <p class="stack">Python · SQL · Power BI</p>
+            <p class="links"><a href="https://github.com/Benedictetwite/REPO" target="_blank" rel="noopener">Code</a> <a href="https://..." target="_blank" rel="noopener">Demo</a></p>
+          </div>
+        </article>
+      -->
+      <div class="projects" hidden></div>
+    </div>
+  </section>
+
+  <!-- Focus -->
+  <section class="section focus" aria-labelledby="focus-title">
+    <div class="wrap narrow">
+      <p class="sec-num"><span>02</span> <span data-i18n="sec_focus">What I want to work on</span></p>
+      <h2 id="focus-title" data-i18n="f_title">AI that holds up in African languages</h2>
+      <p data-i18n="f_p1">Most reliability and safety testing of language models happens in English. I want to measure how these systems behave in low-resource African languages, including the national languages of the DRC, and where they fail: confident wrong answers, uneven refusals, and quality gaps between groups of speakers.</p>
+      <p data-i18n="f_p2">The TB study taught me the method I want to bring to that work: choose the metric that matches the real use, keep the test data untouched, look for hidden shortcuts, and publish the weak results with the strong ones.</p>
+      <p class="topics">Multilingual NLP · AI safety · Trustworthy AI · Algorithmic fairness</p>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="section" id="experience" aria-labelledby="exp-title">
+    <div class="wrap">
+      <p class="sec-num"><span>03</span> <span data-i18n="sec_exp">Experience</span></p>
+      <h2 id="exp-title" class="sr-only" data-i18n="sec_exp">Experience</h2>
+      <div class="two-col">
+        <div>
+          <h3 class="col-title" data-i18n="exp_work">Work</h3>
+          <ol class="timeline">
+            <li>
+              <p class="when" data-i18n="e1_when">Apr 2026 – now</p>
+              <h4>Data Analyst <span class="org">· Equity BCDC, Kinshasa</span></h4>
+              <p data-i18n="e1_desc">I analyse banking data to find trends and business insights, clean and validate it, and build the reports and dashboards that managers use to decide.</p>
+            </li>
+            <li>
+              <p class="when" data-i18n="e2_when">Feb 2026 – Apr 2026</p>
+              <h4><span data-i18n="e2_role">Machine Learning Automation Engineer</span> <span class="org">· Neotex AI DRC, Kinshasa</span></h4>
+              <p data-i18n="e2_desc">Built pipelines to collect, clean, enrich and standardise data, automated data preparation in Python and SQL, and trained and tuned models for client needs.</p>
+            </li>
+            <li>
+              <p class="when" data-i18n="e3_when">May 2024 – Jul 2024</p>
+              <h4><span data-i18n="e3_role">Software Engineer Intern</span> <span class="org">· Tenke Fungurume Mining</span></h4>
+              <p data-i18n="e3_desc">Analysed equipment performance data to find inefficiencies and built software to monitor installation metrics. The process changes it supported raised installation efficiency by 20%.</p>
+            </li>
+          </ol>
+        </div>
+        <div>
+          <h3 class="col-title" data-i18n="exp_edu">Education</h3>
+          <ol class="timeline">
+            <li>
+              <p class="when">2020 – 2025</p>
+              <h4><span data-i18n="ed1_role">BSc in Computer Science</span> <span class="org">· Mapon University, Kindu</span></h4>
+              <p data-i18n="ed1_desc">Grade 77%. Final research project on tuberculosis screening from cough audio. Matata Ponyo academic excellence scholarship in 2021, 2022 and 2023.</p>
+            </li>
+            <li>
+              <p class="when">2013 – 2019</p>
+              <h4><span data-i18n="ed2_role">State Diploma, Chemistry–Biology</span> <span class="org">· Mwanga High School, Goma</span></h4>
+              <p data-i18n="ed2_desc">Grade 77%. Mathematics, physics, chemistry and biology.</p>
+            </li>
+          </ol>
+          <h3 class="col-title" data-i18n="exp_cert">Certificates</h3>
+          <ul class="plain">
+            <li>AWS Certified AI Practitioner</li>
+            <li>Google Data Analytics</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community -->
+  <section class="section" id="community" aria-labelledby="com-title">
+    <div class="wrap">
+      <p class="sec-num"><span>04</span> <span data-i18n="sec_com">Community and recognition</span></p>
+      <h2 id="com-title" class="sr-only" data-i18n="sec_com">Community and recognition</h2>
+      <div class="cards">
+        <article class="card">
+          <h3 data-i18n="c_lead">Leadership</h3>
+          <dl class="rows">
+            <div><dt>IndabaX DRC</dt><dd><span data-i18n="c_l1">Co-organiser of the DRC's machine-learning community meetings and conferences: programme, member communication and logistics.</span> <span class="when">2024 – 2026</span></dd></div>
+            <div><dt>Mapon University</dt><dd><span data-i18n="c_l2">Vice coordinator of students: ran student projects, timelines and the link with the administration.</span> <span class="when">2023 – 2024</span></dd></div>
+          </dl>
+        </article>
+        <article class="card">
+          <h3 data-i18n="c_events">Conferences</h3>
+          <dl class="rows">
+            <div><dt>Deep Learning Indaba 2026</dt><dd><span data-i18n="c_e1">Lagos, Nigeria · poster presentation</span></dd></div>
+            <div><dt>Deep Learning IndabaX DRC 2026</dt><dd>Lubumbashi</dd></div>
+            <div><dt>Deep Learning IndabaX DRC 2025</dt><dd>Kinshasa</dd></div>
+            <div><dt>DevFest, Google Developer Groups 2025</dt><dd>Kinshasa</dd></div>
+          </dl>
+        </article>
+        <article class="card">
+          <h3 data-i18n="c_awards">Awards</h3>
+          <dl class="rows">
+            <div><dt data-i18n="c_a1t">First prize, Hack4Trust hackathon</dt><dd>Numex Africa 2026</dd></div>
+            <div><dt data-i18n="c_a2t">Second prize, hackathon</dt><dd>Africa Tech Invest Conference 2025</dd></div>
+            <div><dt data-i18n="c_a3t">Matata Ponyo academic excellence scholarship</dt><dd><span>Mapon University</span> <span class="when">2021 · 2022 · 2023</span></dd></div>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section" aria-labelledby="skills-title">
+    <div class="wrap">
+      <p class="sec-num"><span>05</span> <span data-i18n="sec_skills">Skills</span></p>
+      <h2 id="skills-title" class="sr-only" data-i18n="sec_skills">Skills</h2>
+      <div class="skills">
+        <div><h3 data-i18n="s_ml">Machine learning</h3><p>Python, PyTorch, TensorFlow, scikit-learn, Hugging Face transformers, <span data-i18n="s_eval">model evaluation and error analysis</span></p></div>
+        <div><h3 data-i18n="s_data">Data</h3><p>SQL, MySQL, Power BI, Excel, <span data-i18n="s_pipe">data cleaning and pipelines, dashboards</span></p></div>
+        <div><h3 data-i18n="s_work">Working with people</h3><p data-i18n="s_people">Project coordination, event organisation, clear writing and presenting, teamwork</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap narrow">
+      <p class="sec-num"><span>06</span> <span data-i18n="sec_contact">Contact</span></p>
+      <h2 id="contact-title" data-i18n="ct_title">Let's talk</h2>
+      <p data-i18n="ct_p">I am open to research positions, graduate programmes, and data and machine-learning roles. Email is the fastest way to reach me.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="mailto:twitendezee@gmail.com">twitendezee@gmail.com</a>
+        <a class="btn btn-ghost" id="linkedin-link" href="#" target="_blank" rel="noopener" hidden>LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/Benedictetwite" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-ghost" href="assets/cv/Benedicte_Twite_Ndeze_CV_2026.pdf" download><span data-i18n="cta_cv">Download CV</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <span>© 2026 Benedicte Twite Ndeze</span>
+    <span data-i18n="foot">Kinshasa, DRC · No cookies, no tracking</span>
+  </div>
+</footer>
+
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
