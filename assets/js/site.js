@@ -5,7 +5,7 @@
   // ---------------------------------------------------------------- settings
   // Fill these in to show the matching buttons (they stay hidden while empty).
   var CONFIG = {
-    demoUrl: "",      // Streamlit demo, e.g. "https://<app>.streamlit.app"
+    demoUrl: "https://tb-cough-audio-screening-93muwjsonminsvmsojhvrv.streamlit.app/",      // Streamlit demo, e.g. "https://<app>.streamlit.app"
     linkedinUrl: ""   // e.g. "https://www.linkedin.com/in/<profile>"
   };
 
